@@ -18,14 +18,14 @@ pipeline {
         stage('Build') {
             steps {
                 echo 'Executing Python application'
-                bat 'python app.py'
+                bat '"C:\\Users\\ICFAI TECH\\anaconda3\\python.exe" app.py'
             }
         }
 
         stage('Test') {
             steps {
                 echo 'Running Python test cases'
-                bat 'python -m unittest -v'
+                bat '"C:\\Users\\ICFAI TECH\\anaconda3\\python.exe" -m unittest -v'
             }
         }
     }
